@@ -92,4 +92,8 @@ public class Station {
             techSystems[i].on();
         }
     }
+
+    void methodForPullRequest () {
+        System.out.println("NEW FOR PR");
+    }
 }
