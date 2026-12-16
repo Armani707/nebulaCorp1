@@ -92,4 +92,8 @@ public class Station {
             techSystems[i].on();
         }
     }
+
+    String methodForPullRequest (String name) {
+        return "SECOND PUSH AND TRY TO MERGE FROM DEV TO MAIN " + name;
+    }
 }
