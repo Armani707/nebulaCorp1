@@ -93,7 +93,7 @@ public class Station {
         }
     }
 
-    void methodForPullRequest () {
-        System.out.println("NEW FOR PR");
+    String methodForPullRequest (String name) {
+        return "SECOND PUSH AND TRY TO MERGE FROM DEV TO MAIN " + name;
     }
 }
